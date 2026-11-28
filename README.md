@@ -1,1 +1,3 @@
 # SteamGameDB
+
+本项目是SteamGameRename项目的配套工程，通过GameDB.db文件为SteamGameRename项目提供可靠的Steam游戏名称汉化数据源。
